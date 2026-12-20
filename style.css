@@ -2999,3 +2999,10 @@ input:focus-visible {
 .mue-cards article{padding:22px;background:var(--surface,#242c24);border:1px solid var(--border,#465443)}
 @media(max-width:700px){.hero{min-height:480px;padding:70px 22px 48px;background-position:62% center}.hero-background{background:rgba(16,29,21,.68)}.mue-cards{grid-template-columns:1fr}.logo-image{width:105px}}
 .reveal{opacity:1;transform:none}
+
+.education-section{background:#18251b;color:#edf5e8}
+.education-section .mue-cards article{border-radius:8px;background:#243429}
+.education-guide{margin-top:24px;padding:20px 24px;border:1px solid #465443;border-radius:8px;line-height:1.8}
+.education-guide summary{cursor:pointer;font-weight:700}
+.education-guide li{margin:8px 0}
+.education-guide:focus-within{outline:2px solid #a9d77e;outline-offset:3px}
