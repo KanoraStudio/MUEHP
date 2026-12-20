@@ -3014,3 +3014,11 @@ input:focus-visible {
 .gameplay-layout img{display:block;width:100%;height:auto;border:1px solid #465443;image-rendering:pixelated}
 .gameplay-layout figcaption{font-size:.85rem;color:#c0cfba;margin-top:8px}
 @media(max-width:700px){.gameplay-layout{grid-template-columns:1fr}}
+
+#auth-dialog{width:min(440px,calc(100% - 32px));padding:26px;border:1px solid #52614f;border-radius:10px;background:#1c2a20;color:#eef5ea}
+#auth-dialog::backdrop{background:#101910aa}
+#auth-dialog form:not([hidden]){display:grid;gap:12px}
+#auth-dialog input{width:100%;padding:12px;border:1px solid #687864;border-radius:5px;font:inherit;background:#f5f8f2;color:#18251b}
+#auth-dialog [hidden]{display:none!important}
+#auth-dialog [role=status]{min-height:1.5em}
+#auth-dialog [data-close-auth]{padding:8px 14px;color:inherit;background:transparent;border:1px solid #687864;border-radius:5px;cursor:pointer}

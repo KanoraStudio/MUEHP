@@ -763,7 +763,7 @@
 
 
                 <a
-                    href="#mue-account"
+                    href="#mue-account" data-open-auth
                     class="mega-card"
                 >
 
@@ -783,7 +783,7 @@
 
 
                 <a
-                    href="#mue-account"
+                    href="#mue-account" data-open-auth
                     class="mega-card"
                 >
 
@@ -803,7 +803,7 @@
 
 
                 <a
-                    href="#mue-account"
+                    href="#mue-account" data-open-auth
                     class="mega-card"
                 >
 
@@ -1382,7 +1382,24 @@
 <p>記録は端末のワールドに保存されます。教員用のオンライン管理や生徒アカウント連携は開発中です。共有端末では個人情報をワールド名に入力しないでください。</p>
 </details>
 </div></section>
-<section class="mue-overview" id="mue-account"><div class="mue-inner"><h2>アカウント</h2><p>メールでのログインを予定しています。教育モードの学習記録は現在、端末のワールドに保存されます。</p></div></section></main>
+<section class="mue-overview" id="mue-account"><div class="mue-inner">
+<h2>アカウント</h2><p id="auth-summary">メールのリンクでログインできます。</p>
+<button class="button button-large" type="button" data-open-auth>メールログイン</button>
+<p>教育モードの学習記録は端末のワールドに保存されます。</p>
+</div></section>
+<dialog id="auth-dialog" aria-labelledby="auth-title">
+<h2 id="auth-title">メールでログイン</h2>
+<form>
+<p>入力したメールアドレスにログインリンクを送信します。初回はアカウントが作成されます。</p>
+<label for="auth-email">メールアドレス</label>
+<input id="auth-email" type="email" autocomplete="email" required maxlength="254">
+<button class="button" type="submit">リンクを送信</button>
+</form>
+<div id="auth-session" hidden><p id="auth-identity"></p><button class="button" id="auth-signout" type="button">ログアウト</button></div>
+<p role="status" aria-live="polite"></p>
+<button type="button" data-close-auth>閉じる</button>
+</dialog>
+<script defer src="auth.bundle.js"></script></main>
 
 
 <!-- ==================================================
