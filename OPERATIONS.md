@@ -6,7 +6,7 @@ changing source files.
 
 ## Local checks
 
-Run `node build.mjs`. Check dist/index.html and the assets referenced by it.
+Run `node check.mjs` and `node build.mjs`. Check dist/index.html and the assets referenced by it.
 Review the page at desktop and narrow mobile widths before deployment.
 
 ## Deployment
