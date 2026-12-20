@@ -2982,3 +2982,20 @@ input:focus-visible {
     }
 
 }
+.ui-icon{width:22px;height:22px;display:block;flex:none}
+.logo-image{width:132px;height:auto;max-height:48px;object-fit:contain}
+.hero{min-height: min(720px, 85svh);padding:100px 6% 70px;justify-content:flex-start;background:#20382d url("assets/images/overworld.png") center center/cover no-repeat}
+.hero-background{background:linear-gradient(90deg,rgba(13,25,19,.94),rgba(18,33,23,.72) 40%,rgba(18,33,23,.08) 85%)}
+.hero-content{width:min(620px,100%);text-align:left;opacity:1;transform:none}
+.hero .reveal{opacity:1;transform:none}
+.hero-title{font-size:clamp(46px,7vw,100px);line-height:1;color:#fff;text-shadow:0 3px 0 #263b28}
+.hero-title span{color:#d4eacb}
+.hero-eyebrow{color:#bce48d}
+.hero-description{margin:24px 0 0;color:#eef4e9}
+.hero-buttons{justify-content:flex-start}
+.mue-overview{padding:56px 6%}
+.mue-inner{max-width:1200px;margin:auto}
+.mue-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.mue-cards article{padding:22px;background:var(--surface,#242c24);border:1px solid var(--border,#465443)}
+@media(max-width:700px){.hero{min-height:480px;padding:70px 22px 48px;background-position:62% center}.hero-background{background:rgba(16,29,21,.68)}.mue-cards{grid-template-columns:1fr}.logo-image{width:105px}}
+.reveal{opacity:1;transform:none}
