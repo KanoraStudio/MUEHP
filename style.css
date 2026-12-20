@@ -3006,3 +3006,11 @@ input:focus-visible {
 .education-guide summary{cursor:pointer;font-weight:700}
 .education-guide li{margin:8px 0}
 .education-guide:focus-within{outline:2px solid #a9d77e;outline-offset:3px}
+
+.gameplay-section{background:#16221a;color:#eef5ea}
+.gameplay-layout{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:32px}
+.gameplay-layout ul{padding-left:1.3em;line-height:1.9}
+.gameplay-layout figure{margin:0}
+.gameplay-layout img{display:block;width:100%;height:auto;border:1px solid #465443;image-rendering:pixelated}
+.gameplay-layout figcaption{font-size:.85rem;color:#c0cfba;margin-top:8px}
+@media(max-width:700px){.gameplay-layout{grid-template-columns:1fr}}
