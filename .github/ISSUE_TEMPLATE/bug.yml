@@ -1,0 +1,15 @@
+name: バグ報告
+description: ゲームの不具合を報告する
+title: "[バグ] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: 何が起きましたか？, placeholder: 例）ブロックを置くと消える }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: 再現手順, placeholder: 例）新しいワールド→木を掘る→… }
+  - type: input
+    id: version
+    attributes: { label: バージョン（タイトル画面左下）, placeholder: 例）0.2.0-beta.1 / Lite }

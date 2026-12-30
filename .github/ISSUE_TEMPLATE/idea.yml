@@ -1,0 +1,9 @@
+name: アイデア
+description: 追加してほしいもの・改善案
+title: "[アイデア] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes: { label: アイデアの内容, placeholder: 例）ベッドを追加してほしい }
+    validations: { required: true }

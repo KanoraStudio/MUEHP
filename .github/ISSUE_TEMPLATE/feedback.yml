@@ -1,0 +1,9 @@
+name: フィードバック
+description: 感想・その他
+title: "[フィードバック] "
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: text
+    attributes: { label: 内容 }
+    validations: { required: true }
