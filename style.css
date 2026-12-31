@@ -3022,3 +3022,8 @@ input:focus-visible {
 #auth-dialog [hidden]{display:none!important}
 #auth-dialog [role=status]{min-height:1.5em}
 #auth-dialog [data-close-auth]{padding:8px 14px;color:inherit;background:transparent;border:1px solid #687864;border-radius:5px;cursor:pointer}
+/* light-mode fixes */
+.mue-cards article{color:#eef3ea}
+.mue-cards article h3,.mue-cards article p{color:#eef3ea}
+.download-box .button{white-space:nowrap;border-radius:999px}
+section{scroll-margin-top:90px}
