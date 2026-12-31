@@ -3,143 +3,287 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Minecraft Unity Edition — MUE</title>
-<meta name="description" content="Minecraft Unity Edition（ベータ 0.2.0-beta.33）。PC・Web・Mobileで遊べる無限ワールドのボクセルサンドボックス。">
+<title>Minecraft Unity Edition — ひとつの世界を、どこからでも。</title>
+<meta name="description" content="Minecraft Unity Edition（ベータ 0.2.0-beta.33）。無限ワールドを探索し、掘って、集めて、建てるボクセルサンドボックス。PC・Web・Mobileの3エディションで遊べます。">
+<meta property="og:title" content="Minecraft Unity Edition">
+<meta property="og:description" content="ひとつの世界を、どこからでも。PC・Web・Mobileで遊べる無限ワールドのボクセルサンドボックス（ベータ版）。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/images/overworld.png">
 <link rel="icon" href="assets/images/mue-mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <script>try{var t=localStorage.getItem('mue-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
-<header class="site-header">
-  <a class="logo" href="#home" aria-label="MUE トップへ"><img src="assets/images/mue-mark.svg" alt=""><span>MUE</span></a>
-  <nav class="main-nav" id="mainNav" aria-label="メインメニュー">
-    <a href="#editions">エディション</a>
-    <a href="#features">機能</a>
-    <a href="#guide">遊び方</a>
-    <a href="#support">サポート</a>
-  </nav>
-  <div class="header-actions">
-    <a class="download-link" href="#mue-download">Download</a>
-    <button class="icon-button" type="button" data-open-auth aria-label="アカウント">👤</button>
-    <button class="icon-button" id="themeButton" type="button" aria-label="ライト／ダーク切り替え">☀</button>
-    <button class="icon-button menu-button" id="menuButton" type="button" aria-label="メニュー" aria-expanded="false">☰</button>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="logo" href="#home" aria-label="Minecraft Unity Edition トップへ">
+      <img src="assets/images/mue-mark.svg" alt="" width="34" height="34">
+      <span class="logo-text">MUE<small>Minecraft Unity Edition</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="メインメニュー">
+      <a href="#features">特徴</a>
+      <a href="#editions">エディション</a>
+      <a href="#guide">遊び方</a>
+      <a href="#support">サポート</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary btn-small" href="#mue-download">ダウンロード</a>
+      <button class="icon-btn" type="button" data-open-auth aria-label="アカウント">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+      </button>
+      <button class="icon-btn" id="themeButton" type="button" aria-label="ライト／ダーク切り替え">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.5 4.5l2 2M17.5 17.5l2 2M19.5 4.5l-2 2M6.5 17.5l-2 2"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuButton" type="button" aria-label="メニュー" aria-expanded="false" aria-controls="mainNav">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 
-<main>
+<main id="main">
+  <!-- HERO -->
   <section class="hero" id="home">
-    <div class="hero-inner">
-      <span class="eyebrow">MINECRAFT UNITY EDITION · BETA 0.2.0-beta.33</span>
-      <h1>Minecraft<br><span>Unity Edition</span></h1>
-      <p>ひとつの世界を、どこからでも。無限ワールドを探索し、掘って、集めて、建てる。PC・Web・Mobileの3エディションで遊べます。</p>
-      <div class="button-row">
-        <a class="button button-primary" href="https://unityroom.com/games/minecraft-unity-edition" target="_blank" rel="noopener">ブラウザで遊ぶ（ベータ版）</a>
-        <a class="button" href="#mue-download">ダウンロード</a>
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <p class="hero-badge"><span class="dot"></span>ベータ版 0.2.0-beta.33 公開中</p>
+      <h1>ひとつの世界を、<br><span class="grad">どこからでも。</span></h1>
+      <p class="hero-lead">Minecraft Unity Editionは、無限に広がるブロックの世界を探索し、掘って、集めて、建てるサンドボックス。PC・Web・Mobile、どの環境でも同じ世界が待っています。</p>
+      <div class="btn-row">
+        <a class="btn btn-primary btn-large" href="https://unityroom.com/games/minecraft-unity-edition" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
+          ブラウザで今すぐ遊ぶ
+        </a>
+        <a class="btn btn-ghost btn-large" href="#mue-download">ダウンロード</a>
       </div>
-      <ul class="hero-points">
-        <li>無限ワールド・バイオーム・洞窟・鉱石</li>
-        <li>昼はブタ・ヒツジ、夜はゾンビ・スケルトン・クモ・クリーパー</li>
-        <li>クラフト・精錬・防具・経験値・スコアランキング</li>
+      <ul class="hero-meta">
+        <li>インストール不要（Web版）</li>
+        <li>ワールドは5つまで保存</li>
+        <li>サバイバル／クリエイティブ</li>
       </ul>
     </div>
+    <div class="hero-wave" aria-hidden="true"></div>
   </section>
 
+  <!-- STATS -->
+  <section class="stats" aria-label="ゲームの概要">
+    <div class="wrap stats-grid">
+      <div class="stat"><strong>無限</strong><span>ワールドの広さ</span></div>
+      <div class="stat"><strong>3</strong><span>エディション（PC／Web／Mobile）</span></div>
+      <div class="stat"><strong>20分</strong><span>ゲーム内の1日（昼と夜）</span></div>
+      <div class="stat"><strong>5</strong><span>保存できるワールド数</span></div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
   <section class="section" id="features">
-    <div class="inner">
-      <span class="eyebrow">GAME FEATURES</span>
-      <h2>世界をつくる楽しさ</h2>
-      <div class="cards">
-        <article><h3>地形の探索</h3><p>シードから生成される無限ワールド。平原・森・砂漠・雪原・山・海と、地下の洞窟・鉱石を探索します。</p></article>
-        <article><h3>ブロック建築</h3><p>ブロックを掘って素材を集め、好きな場所に置く。ワールドは5つまで作って保存できます。</p></article>
-        <article><h3>クラフトとサバイバル</h3><p>道具・剣・防具・松明・パンを作り、満腹度と体力を管理。サバイバル／クリエイティブ切り替え対応。</p></article>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">FEATURES</p>
+        <h2>掘る、集める、建てる。<br>そして、生き延びる。</h2>
+        <p class="section-lead">地形はシードから自動生成。昼はのんびり建築、夜はモブとの戦い。素材集めからスコアランキングまで、サバイバルの一通りが詰まっています。</p>
       </div>
-      <figure class="shot">
-        <img src="assets/images/gameplay-v3.png" alt="Minecraft Unity Editionのゲーム画面。草原と木のある地形">
-        <figcaption>ゲーム画面（開発中のベータ版）</figcaption>
-      </figure>
+
+      <div class="bento">
+        <article class="card card-wide reveal">
+          <img src="assets/images/gameplay-v3.png" alt="草原と木のある地形を探索するゲーム画面" loading="lazy">
+          <div class="card-body">
+            <h3>無限ワールドの探索</h3>
+            <p>平原・森・砂漠・雪原・山・海。歩くほどに新しい地形が生まれ、地下には洞窟と石炭・鉄・金・ダイヤモンドなどの鉱石が眠っています。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3l7 7-9.5 9.5a2.1 2.1 0 0 1-3-3L14 3z"/><path d="M12 5l7 7"/></svg></div>
+          <h3>クラフトと精錬</h3>
+          <p>木材から作業台、ピッケル、剣、防具、松明、パンまで。かまどで鉄や金を精錬して、装備を強くしていけます。</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 13.5A8 8 0 1 1 10.5 4 6.5 6.5 0 0 0 20 13.5z"/><path d="M17 4l.6 1.8L19.5 6.4l-1.9.6L17 8.8l-.6-1.8-1.9-.6 1.9-.6z"/></svg></div>
+          <h3>昼と夜のモブ</h3>
+          <p>昼はブタとヒツジ、夜はゾンビ・スケルトン・クモ・クリーパー。体力と満腹度を管理しながら朝まで生き延びましょう。</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></svg></div>
+          <h3>経験値とスコア</h3>
+          <p>採掘と戦闘で経験値を集めてレベルアップ。生き残った日数・倒したモブ・掘ったブロックの合計点がスコアとしてランキングに記録されます。</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/></svg></div>
+          <h3>自由な建築</h3>
+          <p>掘ったブロックはそのまま建材に。家でも塔でも、思いつくままに積み上げられます。クリエイティブモードなら素材も体力も気にせず建築に集中できます。</p>
+        </article>
+      </div>
     </div>
   </section>
 
-  <section class="section section-alt" id="editions">
-    <div class="inner">
-      <span class="eyebrow">EDITIONS</span>
-      <h2>あなたの環境で</h2>
-      <div class="cards">
-        <article><span class="card-num">01</span><h3>PC Edition</h3><p>Windows／Mac／Linux向け。描画範囲の広いFull版。キーボード＋マウスで遊びます。</p><a href="#mue-download">ダウンロードへ →</a></article>
-        <article><span class="card-num">02</span><h3>Web Edition</h3><p>unityroomでそのまま遊べるLite版。スマホのブラウザでもタッチ操作できます。</p><a href="https://unityroom.com/games/minecraft-unity-edition" target="_blank" rel="noopener">unityroomで遊ぶ →</a></article>
-        <article><span class="card-num">03</span><h3>Mobile Edition</h3><p>Android向けAPK。タッチ操作（移動・視点・ジャンプ・掘る・置く）に対応。</p><a href="MinecraftUnityEdition.apk" download>APKをダウンロード →</a></article>
+  <!-- EDITIONS -->
+  <section class="section section-tint" id="editions">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">EDITIONS</p>
+        <h2>あなたの環境で遊べます</h2>
+        <p class="section-lead">同じゲームを、環境に合わせて3つの形で用意しました。</p>
       </div>
-      <p class="note">マルチプレイは準備中です。教育版も今後の予定で、まずはベータ版で素材集め・建築・探索を体験できます。</p>
+      <div class="editions">
+        <article class="edition reveal">
+          <p class="edition-tag">PC</p>
+          <h3>PC Edition</h3>
+          <p class="edition-desc">Windows／Mac／Linux向け。描画範囲の広いFull版を、キーボードとマウスでじっくり遊べます。</p>
+          <ul class="check-list">
+            <li>広い描画範囲（Full）</li>
+            <li>マウス視点＋キーボード操作</li>
+            <li>ワールド5つ・オートセーブ</li>
+          </ul>
+          <a class="btn btn-outline" href="#mue-download">ダウンロードへ</a>
+        </article>
+        <article class="edition edition-featured reveal">
+          <p class="edition-tag">WEB<span class="edition-pop">おすすめ</span></p>
+          <h3>Web Edition</h3>
+          <p class="edition-desc">unityroomでそのまま遊べるLite版。インストール不要で、スマホのブラウザでもタッチ操作できます。</p>
+          <ul class="check-list">
+            <li>ブラウザですぐ開始</li>
+            <li>スマホでもタッチ操作</li>
+            <li>スコアランキング対応</li>
+          </ul>
+          <a class="btn btn-primary" href="https://unityroom.com/games/minecraft-unity-edition" target="_blank" rel="noopener">unityroomで遊ぶ</a>
+        </article>
+        <article class="edition reveal">
+          <p class="edition-tag">MOBILE</p>
+          <h3>Mobile Edition</h3>
+          <p class="edition-desc">Android向けAPK。移動・視点・ジャンプ・掘る・置くまで、タッチ操作に最適化しています。</p>
+          <ul class="check-list">
+            <li>Android 8以降（ARM64）</li>
+            <li>タッチ操作に最適化</li>
+            <li>ゲーム内アップデート確認</li>
+          </ul>
+          <a class="btn btn-outline" href="MinecraftUnityEdition.apk" download>APKをダウンロード</a>
+        </article>
+      </div>
+      <p class="note reveal">マルチプレイは準備中です。教育版も今後の予定で、まずはベータ版で素材集め・建築・探索を体験できます。</p>
     </div>
   </section>
 
+  <!-- DOWNLOAD -->
   <section class="section" id="mue-download">
-    <div class="inner">
-      <div class="download-box">
-        <div>
-          <span class="eyebrow">DOWNLOAD</span>
-          <h2>Minecraft Unity Editionをはじめよう。</h2>
-          <p>ベータ版 0.2.0-beta.33。Web版はunityroom、Android版はAPKを配布中。ゲーム内からアップデート確認もできます。</p>
+    <div class="wrap">
+      <div class="download-panel reveal">
+        <div class="download-text">
+          <p class="eyebrow eyebrow-light">DOWNLOAD</p>
+          <h2>Minecraft Unity Editionを<br>はじめよう。</h2>
+          <p>現在のベータ版は <strong>0.2.0-beta.33</strong>。Web版はunityroom、Android版はAPKを配布中です。新バージョンが出たら、ゲームのメニューからお知らせします。</p>
         </div>
         <div class="download-actions">
-          <a class="button button-primary" href="https://unityroom.com/games/minecraft-unity-edition" target="_blank" rel="noopener">ブラウザで遊ぶ（ベータ版）</a>
-          <a class="button" href="MinecraftUnityEdition.apk" download>Android版APKをダウンロード</a>
+          <a class="btn btn-primary btn-large" href="https://unityroom.com/games/minecraft-unity-edition" target="_blank" rel="noopener">ブラウザで遊ぶ（ベータ版）</a>
+          <a class="btn btn-ghost btn-large" href="MinecraftUnityEdition.apk" download>Android版APK（約27MB）</a>
+          <p class="download-note">APKはダウンロード後、タップしてインストールしてください（上書き更新できます）。</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section section-alt" id="guide">
-    <div class="inner">
-      <span class="eyebrow">HOW TO PLAY</span>
-      <h2>はじめての方へ</h2>
-      <div class="cards">
-        <article><h3>PC操作</h3><p>WASD：移動／マウス：視点／Space：ジャンプ<br>左長押し：掘る／右クリック：置く<br>E：持ち物・クラフト／Q：食べる／F：飛行／Esc：メニュー</p></article>
-        <article><h3>スマホ操作</h3><p>左側ドラッグ：移動／右側ドラッグ：視点<br>ボタン：ジャンプ・掘る・置く・メニュー・持ち物</p></article>
-        <article><h3>最初の目標</h3><p>木を掘って木材 → 作業台 → ピッケル。石炭と鉄を集めて、夜のモブに備えましょう。死んだときのスコアはランキングに記録されます。</p></article>
+  <!-- GUIDE -->
+  <section class="section section-tint" id="guide">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">HOW TO PLAY</p>
+        <h2>はじめての方へ</h2>
+        <p class="section-lead">最初の目標はシンプル。木を掘って木材を作り、作業台とピッケルを用意すること。石炭と鉄が集まれば、夜も怖くありません。</p>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><span class="step-num">1</span><h3>木を掘る</h3><p>近くの木を長押しで掘って原木を集め、持ち物画面（Eキー）で木材に加工します。</p></li>
+        <li class="reveal"><span class="step-num">2</span><h3>道具を作る</h3><p>木材から作業台と棒、木のピッケルを作成。石を掘れるようになったら石の道具へ。</p></li>
+        <li class="reveal"><span class="step-num">3</span><h3>夜に備える</h3><p>松明と食料を用意して、簡単な拠点を。夜のモブを倒すと経験値とドロップが手に入ります。</p></li>
+      </ol>
+      <div class="controls reveal">
+        <div class="control-card">
+          <h3>PC操作</h3>
+          <table>
+            <tr><th>WASD</th><td>移動</td><th>マウス</th><td>視点</td></tr>
+            <tr><th>Space</th><td>ジャンプ</td><th>Shift</th><td>ダッシュ</td></tr>
+            <tr><th>左長押し</th><td>掘る／攻撃</td><th>右クリック</th><td>ブロックを置く</td></tr>
+            <tr><th>E</th><td>持ち物・クラフト</td><th>1〜9／ホイール</th><td>アイテム選択</td></tr>
+            <tr><th>Q</th><td>食べる</td><th>F</th><td>飛行モード</td></tr>
+            <tr><th>F3</th><td>座標表示</td><th>Esc</th><td>メニュー</td></tr>
+          </table>
+        </div>
+        <div class="control-card">
+          <h3>スマホ操作</h3>
+          <table>
+            <tr><th>左側ドラッグ</th><td>移動</td></tr>
+            <tr><th>右側ドラッグ</th><td>視点</td></tr>
+            <tr><th>ボタン</th><td>ジャンプ・掘る・置く</td></tr>
+            <tr><th>ボタン</th><td>メニュー・持ち物</td></tr>
+          </table>
+          <p class="control-note">設定画面で難易度・サバイバル／クリエイティブ・マウス感度・視野角・音量を変えられます。</p>
+        </div>
       </div>
     </div>
   </section>
 
+  <!-- SUPPORT -->
   <section class="section" id="support">
-    <div class="inner support-grid">
-      <div>
-        <span class="eyebrow">SUPPORT</span>
-        <h2>困ったときは、サポートへ。</h2>
-        <p>不具合やアイデアは、ゲームのメニューにある「フィードバック・バグ報告」から送れます。ログイン不要です。</p>
+    <div class="wrap support-grid">
+      <div class="reveal">
+        <p class="eyebrow">SUPPORT</p>
+        <h2>困ったときは、<br>サポートへ。</h2>
+        <p class="section-lead">不具合・アイデア・感想は、ゲームのメニューにある「フィードバック・バグ報告」からそのまま送れます。ログインは不要です。いただいた声は次のバージョンに反映していきます。</p>
+        <a class="btn btn-outline" href="https://unityroom.com/games/minecraft-unity-edition" target="_blank" rel="noopener">ゲームを開いて送る</a>
       </div>
-      <div id="mue-account">
+      <div class="account-card reveal" id="mue-account">
         <h3>アカウント</h3>
         <p id="auth-summary">メールのリンクでログインできます。</p>
-        <button class="button" type="button" data-open-auth>メールログイン</button>
-        <p class="note">ワールドのセーブは端末内に保存されます。</p>
+        <button class="btn btn-primary" type="button" data-open-auth>メールログイン</button>
+        <p class="note">ワールドのセーブデータは端末内に保存されます。</p>
       </div>
     </div>
   </section>
 </main>
 
-<footer>
-  <div class="inner footer-inner">
-    <span><strong>MUE</strong>　Minecraft Unity Edition（非公式の個人開発ベータ版）</span>
-    <nav><a href="#editions">エディション</a><a href="#features">機能</a><a href="#mue-download">Download</a><a href="#support">サポート</a></nav>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="logo" href="#home" aria-label="トップへ">
+        <img src="assets/images/mue-mark.svg" alt="" width="30" height="30">
+        <span class="logo-text">MUE<small>Minecraft Unity Edition</small></span>
+      </a>
+      <p class="footer-note">非公式の個人開発ベータ版です。MinecraftはMojang Studiosの商標であり、本作は公式とは関係ありません。</p>
+    </div>
+    <nav aria-label="フッターメニュー">
+      <a href="#features">特徴</a>
+      <a href="#editions">エディション</a>
+      <a href="#guide">遊び方</a>
+      <a href="#mue-download">ダウンロード</a>
+      <a href="#support">サポート</a>
+    </nav>
   </div>
-  <div class="inner footer-bottom">© <span id="year">2026</span> Kanora Studio</div>
+  <div class="wrap footer-bottom">
+    <span>© <span id="year">2026</span> Kanora Studio</span>
+    <span>ベータ版 0.2.0-beta.33</span>
+  </div>
 </footer>
 
 <dialog id="auth-dialog" aria-labelledby="auth-title">
   <h2 id="auth-title">メールでログイン</h2>
   <form method="dialog">
-    <label>メールアドレス <input id="auth-email" type="email" autocomplete="email" required maxlength="254"></label>
-    <p role="status"></p>
-    <div class="button-row">
-      <button class="button button-primary" type="submit">ログインリンクを送る</button>
-      <button class="button" type="button" data-close-auth>閉じる</button>
+    <label>メールアドレス
+      <input id="auth-email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com">
+    </label>
+    <p class="auth-status" role="status"></p>
+    <div class="btn-row">
+      <button class="btn btn-primary" type="submit">ログインリンクを送る</button>
+      <button class="btn btn-outline" type="button" data-close-auth>閉じる</button>
     </div>
   </form>
   <div id="auth-session" hidden>
     <p id="auth-identity"></p>
-    <button class="button" id="auth-signout" type="button">ログアウト</button>
-    <button class="button" type="button" data-close-auth>閉じる</button>
+    <div class="btn-row">
+      <button class="btn btn-primary" id="auth-signout" type="button">ログアウト</button>
+      <button class="btn btn-outline" type="button" data-close-auth>閉じる</button>
+    </div>
   </div>
 </dialog>
 
